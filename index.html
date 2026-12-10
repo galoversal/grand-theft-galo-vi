@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grand Theft Galo VI — Galostar Games | Edição Belo Horizonte</title>
+  <meta name="description" content="Site oficial do Grand Theft Galo VI da Galostar Games. Explore Belo Horizonte e jogue Fuga em Beagá: Rumo à Arena MRV!" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Chakra+Petch:wght@500;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR ESTILO ROCKSTAR / GALOSTAR GAMES -->
+  <header class="galostar-navbar">
+    <div class="nav-inner">
+      <a href="#topo" class="brand-lockup">
+        <div class="galostar-badge">G★</div>
+        <div class="brand-text">
+          <span class="brand-studio">Galostar Games Apresenta</span>
+          <span class="brand-title">Grand Theft Galo VI</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação Principal">
+        <a href="#jogo-bh">Jogar em BH</a>
+        <a href="#elenco">Elenco da Massa</a>
+        <a href="#mapa-bh">Mapa de Beagá</a>
+        <a href="#github-repo">Arquivos GitHub</a>
+      </nav>
+
+      <div class="radio-pill" title="Sintetizador Rádio Beagá Vice FM">
+        <button id="radioToggleBtn" class="radio-btn" aria-label="Tocar ou pausar rádio">▶</button>
+        <div class="radio-info">
+          <span id="radioStationName" class="radio-station-name">BEAGÁ VICE FM 101.9</span>
+          <span id="radioGenre" class="radio-genre">Synthwave Mineiro &amp; Groove 80s</span>
+        </div>
+        <button id="radioNextBtn" class="radio-next-btn" title="Trocar estação">FM ↻</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="topo">
+    <!-- HERO SECTION COM CAPA OFICIAL INTERATIVA -->
+    <section class="hero-section">
+      <div>
+        <div class="eyebrow-tag">★ Galostar Games • Edição Belo Horizonte</div>
+        <h1 class="hero-headline">
+          BEM-VINDO A <span>BEAGÁ</span>, TERRA DO GALO.
+        </h1>
+        <p class="hero-sub">
+          Da Lagoa da Pampulha até a Arena MRV, domine as ruas de Belo Horizonte no lançamento mais aguardado da Galostar Games. Clique nos números sobre a capa para inspecionar cada detalhe!
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#jogo-bh" class="btn-primary">🎮 Jogar Fuga em Beagá</a>
+          <a href="#mapa-bh" class="btn-secondary">📍 Explorar Mapa de BH</a>
+        </div>
+
+        <div class="wanted-bar">
+          <span class="wanted-label">Nível de Procurado em BH:</span>
+          <span class="wanted-stars" aria-label="5 estrelas">★★★★★</span>
+        </div>
+      </div>
+
+      <div>
+        <div class="cover-frame">
+          <div class="cover-inner">
+            <img
+              src="./capa-gtg6.png"
+              alt="Capa oficial Grand Theft Galo VI da Galostar Games"
+              class="cover-image"
+            />
+            <div id="coverHotspotsLayer"></div>
+          </div>
+        </div>
+
+        <div class="hotspot-card">
+          <div>
+            <h4 id="hotspotTitle">Sobrevoo na Arena MRV</h4>
+            <p id="hotspotDesc">Helicóptero tático da Galostar monitorando a chegada da Massa alvinegra na Casa do Galo.</p>
+          </div>
+          <span id="hotspotLoc" class="hotspot-loc">Bairro Califórnia, BH</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MINI-GAME TEMÁTICO DE BELO HORIZONTE -->
+    <section id="jogo-bh" class="section-container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Arcade Oficial Galostar</div>
+          <h2 class="section-title">Fuga em Beagá: Rumo à Arena MRV</h2>
+        </div>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">
+          Use <strong>← →</strong> (ou <strong>A / D</strong>) para desviar e <strong>ESPAÇO</strong> para ativar o Nitro!
+        </p>
+      </div>
+
+      <div class="arcade-wrapper">
+        <!-- Seletor de Personagem / Veículo da Capa -->
+        <div id="racerSelector" class="racer-selector"></div>
+
+        <!-- HUD Estilo Rockstar -->
+        <div class="hud-bar">
+          <div class="hud-item">
+            <span class="hud-label">Pontuação</span>
+            <span id="hudScore" class="hud-value gold">0</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Distância (Meta: 3000m)</span>
+            <span id="hudDistance" class="hud-value">0m</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Região Atual de BH</span>
+            <span id="hudRegion" class="hud-value pink" style="font-size: 1.05rem;">Lagoa da Pampulha</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Recorde Local</span>
+            <span id="hudHighScore" class="hud-value">0</span>
+          </div>
+          <div class="hud-item">
+            <span class="hud-label">Nitro da Massa</span>
+            <div class="nitro-track">
+              <div id="nitroFill" class="nitro-fill"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Palco Canvas 60fps -->
+        <div class="canvas-stage">
+          <canvas id="bhGameCanvas" width="900" height="490"></canvas>
+
+          <div id="gameOverlay" class="game-overlay">
+            <h3 id="overlayTitle">MISSÃO: ATRAVESSAR BELO HORIZONTE</h3>
+            <p id="overlayDesc">
+              Largada na Lagoa da Pampulha, passando pela Praça Sete, Savassi e Serra do Curral até acender os refletores da Arena MRV!
+            </p>
+            <div class="legend-strip">
+              <span class="legend-badge">🟡 PQ = Pão de Queijo (+100)</span>
+              <span class="legend-badge">🟠 NITRO = Feijão Tropeiro (+35% Nitro)</span>
+              <span class="legend-badge">🛡️ CAM = Escudo Invencível</span>
+              <span class="legend-badge">⚠️ Desvie de Blitz, Move, Obra e Capivara!</span>
+            </div>
+            <button id="startGameBtn" class="btn-primary">▶ INICIAR MISSÃO EM BH</button>
+          </div>
+        </div>
+
+        <!-- Controles Touch / Clique -->
+        <div class="touch-controls">
+          <button id="btnLeft" class="ctrl-btn">⬅ ESQUERDA</button>
+          <button id="btnNitro" class="ctrl-btn nitro-btn">🔥 NITRO DA MASSA (ESPAÇO)</button>
+          <button id="btnRight" class="ctrl-btn">DIREITA ➡</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ELENCO DA MASSA (CARREGADO VIA JSON) -->
+    <section id="elenco" class="section-container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Protagonistas da Capa</div>
+          <h2 class="section-title">Elenco da Galostar Games</h2>
+        </div>
+      </div>
+      <div id="charactersGrid" class="characters-grid"></div>
+    </section>
+
+    <!-- MAPA INTERATIVO DE BELO HORIZONTE -->
+    <section id="mapa-bh" class="section-container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Guia Turístico &amp; Missões</div>
+          <h2 class="section-title">Explore Belo Horizonte</h2>
+        </div>
+      </div>
+
+      <div class="bh-map-layout">
+        <div class="map-board">
+          <svg class="map-svg" viewBox="0 0 800 550" aria-hidden="true">
+            <defs>
+              <radialGradient id="lakeGrad" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#3a86ff" stop-opacity="0.55" />
+                <stop offset="100%" stop-color="#7b2cbf" stop-opacity="0.15" />
+              </radialGradient>
+            </defs>
+            <!-- Grade estilo radar GTA -->
+            <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+              <line x1="0" y1="110" x2="800" y2="110" />
+              <line x1="0" y1="220" x2="800" y2="220" />
+              <line x1="0" y1="330" x2="800" y2="330" />
+              <line x1="0" y1="440" x2="800" y2="440" />
+              <line x1="160" y1="0" x2="160" y2="550" />
+              <line x1="320" y1="0" x2="320" y2="550" />
+              <line x1="480" y1="0" x2="480" y2="550" />
+              <line x1="640" y1="0" x2="640" y2="550" />
+            </g>
+            <!-- Lagoa da Pampulha -->
+            <path d="M160,115 Q225,85 275,125 T230,175 Q165,165 160,115 Z" fill="url(#lakeGrad)" stroke="#ff2a85" stroke-width="2" />
+            <!-- Anel Rodoviário / Av. do Contorno -->
+            <path d="M220,145 Q420,160 430,270 T530,360 Q360,440 185,365 Z" fill="none" stroke="#f5c518" stroke-width="3" stroke-dasharray="10 7" />
+            <!-- Serra do Curral -->
+            <path d="M460,470 L560,395 L650,435 L740,380" fill="none" stroke="#ff8c00" stroke-width="4" />
+          </svg>
+          <div id="bhMapPins"></div>
+        </div>
+
+        <div class="location-detail-card">
+          <div id="locZone" class="loc-zone">Região da Pampulha</div>
+          <h3 id="locName">Lagoa da Pampulha</h3>
+          <div id="locLandmark" class="loc-landmark">Igrejinha de São Francisco &amp; Orla</div>
+          <p id="locDesc">
+            Ponto de partida da missão: lanchas rápidas, flamingos rosa voando sobre a lagoa e capivaras atravessando a ciclovia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESTRUTURA MODULAR PARA GITHUB PAGES -->
+    <section id="github-repo" class="section-container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Arquitetura Limpa &amp; Separada</div>
+          <h2 class="section-title">Pronto para o GitHub Pages</h2>
+        </div>
+      </div>
+
+      <div class="repo-box">
+        <div>
+          <h3 style="color: var(--galo-gold); margin-bottom: 0.6rem;">Estrutura de Arquivos do Repositório</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem; margin-bottom: 1rem;">
+            Cada camada do projeto foi separada em arquivos independentes (HTML, CSS, JS, JSON e Manifest) para facilitar manutenção, versionamento no Git e hospedagem gratuita no GitHub Pages.
+          </p>
+          <p style="color: var(--galo-white); font-size: 0.88rem;">
+            <strong>Como publicar:</strong> Crie um repositório no GitHub, envie os arquivos separados para a branch <code>main</code> e ative <em>Settings → Pages → Deploy from a branch</em>.
+          </p>
+        </div>
+
+        <pre class="file-tree">grand-theft-galo-vi/
+├── <span>index.html</span>       # Estrutura principal e seções
+├── <span>style.css</span>        # Tema Rockstar / Vice City / Galo
+├── <span>game.js</span>          # Motor Canvas BH + Rádio Web Audio
+├── <span>game-data.json</span>   # Dados do elenco, bairros e capa
+├── <span>manifest.json</span>    # Configuração PWA para celular
+├── <span>capa-gtg6.png</span>    # Arte oficial da capa
+└── <span>README.md</span>        # Documentação do repositório</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Galostar Games</strong> • Grand Theft Galo VI — Homenagem criativa a Belo Horizonte e à Massa Atleticana.</p>
+  </footer>
+
+  <script src="./game.js"></script>
+</body>
+</html>

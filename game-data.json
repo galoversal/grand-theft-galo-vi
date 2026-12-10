@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "title": "Grand Theft Galo VI",
+    "studio": "Galostar Games",
+    "city": "Belo Horizonte - MG",
+    "edition": "Edição Especial Beagá 1908",
+    "version": "6.1.1908"
+  },
+  "coverHotspots": [
+    {
+      "id": "heli-arena",
+      "x": 16,
+      "y": 14,
+      "title": "Sobrevoo na Arena MRV",
+      "location": "Bairro Califórnia, BH",
+      "desc": "Helicóptero tático da Galostar monitorando a chegada da Massa alvinegra na Casa do Galo."
+    },
+    {
+      "id": "camisa-10",
+      "x": 50,
+      "y": 16,
+      "title": "O Maestro da Massa",
+      "location": "Lourdes / Savassi, BH",
+      "desc": "Manto listrado tradicional, corrente de ouro e visão de jogo digna de chefe de Beagá."
+    },
+    {
+      "id": "grau-moto",
+      "x": 85,
+      "y": 15,
+      "title": "Rei do Grau na Savassi",
+      "location": "Av. Cristóvão Colombo, BH",
+      "desc": "Moto roxa empinando no estilo clássico Vice City pelas avenidas arborizadas de Belo Horizonte."
+    },
+    {
+      "id": "paredao-luva-rosa",
+      "x": 15,
+      "y": 82,
+      "title": "Paredão Luva Rosa",
+      "location": "Porta da Arena MRV, BH",
+      "desc": "Uniforme amarelo, luvas rosa choque e supercarro com portas tesoura: ninguém passa pela defesa."
+    },
+    {
+      "id": "galo-doido",
+      "x": 50,
+      "y": 85,
+      "title": "Galo Doido: O Chefe Final",
+      "location": "Orla da Pampulha, BH",
+      "desc": "Bandana alvinegra do CAM no pescoço e disposição infinita para dominar a noite mineira."
+    },
+    {
+      "id": "lancha-pampulha",
+      "x": 84,
+      "y": 82,
+      "title": "Fuga na Lagoa da Pampulha",
+      "location": "Av. Otacílio Negrão de Lima, BH",
+      "desc": "Lancha esportiva cortando as águas da Pampulha escoltada pelos flamingos rosa de Beagá."
+    }
+  ],
+  "characters": [
+    {
+      "id": "galo-doido",
+      "name": "Galo Doido",
+      "role": "Mascote & Chefe da Massa",
+      "turf": "Arena MRV & Praça Sete",
+      "badge": "LENDÁRIO",
+      "accent": "#f5c518",
+      "vehicleName": "Galo Turbo (Corrida)",
+      "perk": "+100% de pontos ao coletar Pão de Queijo e Escudo do Galo",
+      "bio": "Com sua bandana do CAM e olhar destemido, o Galo Doido atravessa Beagá de ponta a ponta sem temer blitz nem trânsito.",
+      "stats": {
+        "velocidade": 92,
+        "raca": 100,
+        "estilo": 95,
+        "malandragem": 98
+      }
+    },
+    {
+      "id": "paredao",
+      "name": "Paredão Luva Rosa",
+      "role": "Guardião da Meta",
+      "turf": "Bairro Califórnia / Arena MRV",
+      "badge": "DEFESA BLINDADA",
+      "accent": "#ff2a85",
+      "vehicleName": "Supercarro Amarelo V12",
+      "perk": "Começa com Escudo Luva Rosa ativo e aguenta +1 batida",
+      "bio": "Equipado com suas icônicas luvas rosa e um supercarro amarelo conversível, fecha o gol e abre caminho no Anel Rodoviário.",
+      "stats": {
+        "velocidade": 96,
+        "raca": 94,
+        "estilo": 99,
+        "malandragem": 88
+      }
+    },
+    {
+      "id": "rei-grau",
+      "name": "Piloto da Moto Roxa",
+      "role": "Especialista em Fuga",
+      "turf": "Savassi & Av. Afonso Pena",
+      "badge": "VELOCIDADE MÁXIMA",
+      "accent": "#9d4edd",
+      "vehicleName": "Esportiva Roxa 1000cc",
+      "perk": "Troca de faixa 40% mais rápida entre os carros e ônibus Move",
+      "bio": "Mestre do grau na Savassi, corta o trânsito da Avenida do Contorno em segundos deixando um rastro neon roxo.",
+      "stats": {
+        "velocidade": 99,
+        "raca": 90,
+        "estilo": 94,
+        "malandragem": 96
+      }
+    },
+    {
+      "id": "piloto-heli",
+      "name": "Águia da Galostar",
+      "role": "Reconhecimento Aéreo",
+      "turf": "Serra do Curral & Pampulha",
+      "badge": "VISÃO PANORÂMICA",
+      "accent": "#ff8c00",
+      "vehicleName": "Helicóptero Galostar",
+      "perk": "Nitro da Massa dura 50% mais tempo sobrevoando os obstáculos",
+      "bio": "Decola do Mirante do Mangabeiras direto para o gramado da Arena MRV trazendo a taça sob o pôr do sol de BH.",
+      "stats": {
+        "velocidade": 94,
+        "raca": 92,
+        "estilo": 97,
+        "malandragem": 93
+      }
+    }
+  ],
+  "bhLocations": [
+    {
+      "id": "pampulha",
+      "name": "Lagoa da Pampulha",
+      "zone": "Região da Pampulha • 0m – 800m",
+      "x": 28,
+      "y": 24,
+      "color": "#ff2a85",
+      "landmark": "Igrejinha de São Francisco & Orla",
+      "description": "Ponto de partida da missão: lanchas rápidas, flamingos rosa voando sobre a lagoa e capivaras atravessando a ciclovia."
+    },
+    {
+      "id": "praca-sete",
+      "name": "Praça Sete (Pirulito)",
+      "zone": "Hipercentro de BH • 800m – 1.800m",
+      "x": 52,
+      "y": 48,
+      "color": "#f5c518",
+      "landmark": "Obelisco da Av. Afonso Pena com Amazonas",
+      "description": "O coração da festa alvinegra! Quando o Galo ganha, o Pirulito vira o ponto de encontro oficial da Massa."
+    },
+    {
+      "id": "savassi",
+      "name": "Savassi & Contorno",
+      "zone": "Zona Sul • 1.200m – 2.200m",
+      "x": 64,
+      "y": 62,
+      "color": "#9d4edd",
+      "landmark": "Praça Diogo de Vasconcelos",
+      "description": "Bares lotados, pão de queijo quentinho, tropeiro reforçado e motos roxas dando grau sob luzes neon."
+    },
+    {
+      "id": "serra-curral",
+      "name": "Serra do Curral & Anel",
+      "zone": "Mirante / Anel Rodoviário • 1.800m – 3.000m",
+      "x": 76,
+      "y": 78,
+      "color": "#ff8c00",
+      "landmark": "Cartão-Postal das Montanhas de Minas",
+      "description": "Trecho de alta adrenalina contornando as montanhas de Beagá rumo à reta final da partida."
+    },
+    {
+      "id": "arena-mrv",
+      "name": "Arena MRV (Casa do Galo)",
+      "zone": "Bairro Califórnia • 3.000m+ (Meta Final)",
+      "x": 22,
+      "y": 66,
+      "color": "#ffffff",
+      "landmark": "Estádio Oficial do Clube Atlético Mineiro",
+      "description": "O caldeirão alvinegro! Chegue aos 3.000m para acender os refletores, soltar fogos e ativar o Modo Campeão."
+    }
+  ],
+  "radioStations": [
+    {
+      "id": "beaga-vice",
+      "name": "BEAGÁ VICE FM 101.9",
+      "genre": "Synthwave Mineiro & Groove 80s",
+      "bpm": 114,
+      "rootFreq": 110
+    },
+    {
+      "id": "arena-rock",
+      "name": "RÁDIO ARENA MRV 190.8",
+      "genre": "Heavy Metal & Rock de Beagá",
+      "bpm": 132,
+      "rootFreq": 146.83
+    },
+    {
+      "id": "savassi-lounge",
+      "name": "SAVASSI SUNSET 98.5",
+      "genre": "Chill Vice & Balada na Contorno",
+      "bpm": 98,
+      "rootFreq": 98.0
+    }
+  ]
+}
